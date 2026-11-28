@@ -10401,23 +10401,6 @@
       "rules": 2,
       "openedAt": "2026-10-29T12:39:17.123Z"
     },
-    "longdated:0x511f9c771449162349795d17becf8b37031acbe1:100807537731701967107635494167696780413491025923190727278787173488227522329952": {
-      "reason": "longdated",
-      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
-      "name": "Bigggggggg",
-      "asset": "100807537731701967107635494167696780413491025923190727278787173488227522329952",
-      "conditionId": "0x598c99fbef3a7d4fb2c3a5af62e67e4ef5f5f7447e966569aee6c917bff12a25",
-      "outcomeIndex": 1,
-      "title": "Will Su Chiao-hui win the next New Taipei Mayor election?",
-      "outcome": "No",
-      "slug": "will-su-chiao-hui-win-the-next-new-taipei-mayor-election-20260813125857202",
-      "whalePrice": 0.51,
-      "ourPrice": 0.51,
-      "shares": 196.078431372549,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-29T13:03:14.932Z"
-    },
     "longdated:0x511f9c771449162349795d17becf8b37031acbe1:22053271793248125256451687157287125154284715142130477499624815153763089628557": {
       "reason": "longdated",
       "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
@@ -24116,6 +24099,26 @@
       "proceeds": 134.36837857908412,
       "pnl": 34.36837857908412,
       "closedAt": "2026-11-28T17:02:07.887Z"
+    },
+    {
+      "reason": "longdated",
+      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+      "name": "Bigggggggg",
+      "asset": "100807537731701967107635494167696780413491025923190727278787173488227522329952",
+      "conditionId": "0x598c99fbef3a7d4fb2c3a5af62e67e4ef5f5f7447e966569aee6c917bff12a25",
+      "outcomeIndex": 1,
+      "title": "Will Su Chiao-hui win the next New Taipei Mayor election?",
+      "outcome": "No",
+      "slug": "will-su-chiao-hui-win-the-next-new-taipei-mayor-election-20260813125857202",
+      "whalePrice": 0.51,
+      "ourPrice": 0.51,
+      "shares": 196.078431372549,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-29T13:03:14.932Z",
+      "proceeds": 196.078431372549,
+      "pnl": 96.078431372549,
+      "closedAt": "2026-11-28T17:13:39.399Z"
     }
   ]
 }
