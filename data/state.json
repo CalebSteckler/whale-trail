@@ -9925,23 +9925,6 @@
       "rules": 2,
       "openedAt": "2026-10-26T16:10:03.371Z"
     },
-    "longdated:0x511f9c771449162349795d17becf8b37031acbe1:59688992236280948767837152950065945772546551197477412160338908856426390592331": {
-      "reason": "longdated",
-      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
-      "name": "Bigggggggg",
-      "asset": "59688992236280948767837152950065945772546551197477412160338908856426390592331",
-      "conditionId": "0x56a64fe9092457dd13b7a99083695e1d1cd0088b3ae562ceece4ae1911aa3c46",
-      "outcomeIndex": 1,
-      "title": "Will Chicago Fire FC win the 2026 MLS Cup?",
-      "outcome": "No",
-      "slug": "will-chicago-fire-fc-win-the-2026-mls-cup",
-      "whalePrice": 0.9519999999999998,
-      "ourPrice": 0.9519999999999998,
-      "shares": 105.0420168067227,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-26T16:10:03.383Z"
-    },
     "longdated:0x511f9c771449162349795d17becf8b37031acbe1:110109643199848038379621052804670623024534746171352025068206870251093343494653": {
       "reason": "longdated",
       "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
@@ -24119,6 +24102,26 @@
       "proceeds": 196.078431372549,
       "pnl": 96.078431372549,
       "closedAt": "2026-11-28T17:13:39.399Z"
+    },
+    {
+      "reason": "longdated",
+      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+      "name": "Bigggggggg",
+      "asset": "59688992236280948767837152950065945772546551197477412160338908856426390592331",
+      "conditionId": "0x56a64fe9092457dd13b7a99083695e1d1cd0088b3ae562ceece4ae1911aa3c46",
+      "outcomeIndex": 1,
+      "title": "Will Chicago Fire FC win the 2026 MLS Cup?",
+      "outcome": "No",
+      "slug": "will-chicago-fire-fc-win-the-2026-mls-cup",
+      "whalePrice": 0.9519999999999998,
+      "ourPrice": 0.9519999999999998,
+      "shares": 105.0420168067227,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-26T16:10:03.383Z",
+      "proceeds": 105.0420168067227,
+      "pnl": 5.0420168067227,
+      "closedAt": "2026-11-28T22:44:52.217Z"
     }
   ]
 }
