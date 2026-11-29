@@ -1,5 +1,5 @@
 Paper copies: 424 ($42400 staked) | closed 402, open 22
-Realized -$1276 | open marked to bid -$182 | total -$1458
+Realized -$1276 | open marked to bid -$189 | total -$1465
 Median price vs whale: 1.7% worse | avg detection lag 229s
 Capital tied up now: $2200 in 22 positions | peak at once $11100 | avg days locked per copy 5.3
 Wins/losses closed: 242/160
@@ -34,14 +34,14 @@ By whale (benched = 20+ closed with negative edge, no longer copied):
   tiger105                    29 closed   -$64  edge -2.2c ±9.3c    |  0 open +$0  BENCHED
   DelidelaDele                25 closed   -$79  edge -0.4c ±9.9c    |  0 open +$0  BENCHED
   WoofMaster                   1 closed  -$100  edge -42.0c ±0.0c   |  0 open +$0
-  ethBELIVER                   1 closed  -$100  edge -73.0c ±0.0c   |  1 open +$25
+  ethBELIVER                   1 closed  -$100  edge -73.0c ±0.0c   |  1 open +$24
   gangmusic                    3 closed  -$131  edge -22.0c ±31.5c  |  0 open +$0
   The Spirit of Ukraine>UMA   12 closed  -$144  edge -7.1c ±11.6c   |  0 open +$0
-  zerone777                   32 closed  -$144  edge +1.7c ±6.4c    |  3 open +$48
+  zerone777                   32 closed  -$144  edge +1.7c ±6.4c    |  3 open +$49
   thanksforplayin             21 closed  -$196  edge -5.6c ±5.7c    |  0 open +$0  BENCHED
-  Bigggggggg                  25 closed  -$210  edge -1.7c ±6.5c    |  8 open +$203  BENCHED
-  defillama7                   9 closed  -$301  edge -22.9c ±11.1c  |  2 open -$186
-  qwen4.1.fund                50 closed  -$481  edge -4.8c ±5.1c    |  7 open -$172  BENCHED
+  Bigggggggg                  25 closed  -$210  edge -1.7c ±6.5c    |  8 open +$191  BENCHED
+  defillama7                   9 closed  -$301  edge -22.9c ±11.1c  |  2 open -$183
+  qwen4.1.fund                50 closed  -$481  edge -4.8c ±5.1c    |  7 open -$169  BENCHED
 
 Skipped bets, had we taken them (97 still open, held to resolution):
 
