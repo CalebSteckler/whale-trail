@@ -184,24 +184,6 @@
       "lagS": 341,
       "openedAt": "2026-10-20T21:17:47.923Z"
     },
-    "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f:86518940039892178675190350795231406679028630218658985031744644246673358976737": {
-      "wallet": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
-      "name": "qwen4.1.fund",
-      "asset": "86518940039892178675190350795231406679028630218658985031744644246673358976737",
-      "conditionId": "0xcf639892d7de2fbab86000fd2bbcaee181b6a9b611664512a415ac16d13dfb4a",
-      "outcomeIndex": 1,
-      "title": "Will Luka Mesec win the 2026 Ljubljana mayoral election?",
-      "outcome": "No",
-      "slug": "will-luka-mesec-win-the-2026-ljubljana-mayoral-election",
-      "eventSlug": "ljubljana-mayoral-election-winner-2026",
-      "whalePrice": 0.7999999999999998,
-      "whaleUsd": 563.752,
-      "ourPrice": 0.8712871287128712,
-      "shares": 114.77272727272728,
-      "stake": 100,
-      "lagS": 159,
-      "openedAt": "2026-10-21T19:21:03.919Z"
-    },
     "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f:101106027123457230511923560603100933782439732335133293995646065340833826927163": {
       "wallet": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
       "name": "qwen4.1.fund",
@@ -9429,6 +9411,28 @@
       "pnl": -100,
       "closedAt": "2026-11-28T17:02:03.556Z",
       "note": "resolved LOSS"
+    },
+    {
+      "wallet": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
+      "name": "qwen4.1.fund",
+      "asset": "86518940039892178675190350795231406679028630218658985031744644246673358976737",
+      "conditionId": "0xcf639892d7de2fbab86000fd2bbcaee181b6a9b611664512a415ac16d13dfb4a",
+      "outcomeIndex": 1,
+      "title": "Will Luka Mesec win the 2026 Ljubljana mayoral election?",
+      "outcome": "No",
+      "slug": "will-luka-mesec-win-the-2026-ljubljana-mayoral-election",
+      "eventSlug": "ljubljana-mayoral-election-winner-2026",
+      "whalePrice": 0.7999999999999998,
+      "whaleUsd": 563.752,
+      "ourPrice": 0.8712871287128712,
+      "shares": 114.77272727272728,
+      "stake": 100,
+      "lagS": 159,
+      "openedAt": "2026-10-21T19:21:03.919Z",
+      "proceeds": 0,
+      "pnl": -100,
+      "closedAt": "2026-11-29T22:43:17.152Z",
+      "note": "resolved LOSS"
     }
   ],
   "shadow": {
@@ -11063,23 +11067,6 @@
       "stake": 100,
       "rules": 2,
       "openedAt": "2026-11-02T17:47:44.365Z"
-    },
-    "topic:0x511f9c771449162349795d17becf8b37031acbe1:51186205443958857650718540568464562614435068303018799305212861373329138984332": {
-      "reason": "topic",
-      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
-      "name": "Bigggggggg",
-      "asset": "51186205443958857650718540568464562614435068303018799305212861373329138984332",
-      "conditionId": "0x800f3e6daf118e27174eca2e4c57b3bf435c223655d38ae3008924f024fc411f",
-      "outcomeIndex": 1,
-      "title": "Will Zoran Janković win the 2026 Ljubljana mayoral election?",
-      "outcome": "No",
-      "slug": "will-zoran-jankovic-win-the-2026-ljubljana-mayoral-election",
-      "whalePrice": 0.3915902021,
-      "ourPrice": 0.3915902021,
-      "shares": 255.369004290008,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-11-02T18:02:44.752Z"
     }
   },
   "shadowClosed": [
@@ -24122,6 +24109,26 @@
       "proceeds": 105.0420168067227,
       "pnl": 5.0420168067227,
       "closedAt": "2026-11-28T22:44:52.217Z"
+    },
+    {
+      "reason": "topic",
+      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+      "name": "Bigggggggg",
+      "asset": "51186205443958857650718540568464562614435068303018799305212861373329138984332",
+      "conditionId": "0x800f3e6daf118e27174eca2e4c57b3bf435c223655d38ae3008924f024fc411f",
+      "outcomeIndex": 1,
+      "title": "Will Zoran Janković win the 2026 Ljubljana mayoral election?",
+      "outcome": "No",
+      "slug": "will-zoran-jankovic-win-the-2026-ljubljana-mayoral-election",
+      "whalePrice": 0.3915902021,
+      "ourPrice": 0.3915902021,
+      "shares": 255.369004290008,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-11-02T18:02:44.752Z",
+      "proceeds": 255.369004290008,
+      "pnl": 155.369004290008,
+      "closedAt": "2026-11-29T22:43:31.359Z"
     }
   ]
 }
