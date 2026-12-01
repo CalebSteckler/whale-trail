@@ -10715,23 +10715,6 @@
       "rules": 2,
       "openedAt": "2026-10-30T16:13:59.504Z"
     },
-    "longdated:0x0c0e270cf879583d6a0142fc817e05b768d0434e:64567203262874493228125345172786119741751988350727082094309463494623975963306": {
-      "reason": "longdated",
-      "wallet": "0x0c0e270cf879583d6a0142fc817e05b768d0434e",
-      "name": "The Spirit of Ukraine>UMA",
-      "asset": "64567203262874493228125345172786119741751988350727082094309463494623975963306",
-      "conditionId": "0xa94d6d38aadfed1c9705800330db2cf11deea1b7086ab1aad647abcc6337651f",
-      "outcomeIndex": 1,
-      "title": "US-Iran Final Nuclear Deal by November 30, 2026?",
-      "outcome": "No",
-      "slug": "us-iran-final-nuclear-deal-by-november-30-2026",
-      "whalePrice": 0.898996017536227,
-      "ourPrice": 0.898996017536227,
-      "shares": 111.23519798681453,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-30T17:43:03.546Z"
-    },
     "benched:0xb0c85813a7a4428f1139ff91d3118a92c391fe7f:94483965432909797688470702512207472940215538148754820061518518664128018848687": {
       "reason": "benched",
       "wallet": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
@@ -24133,6 +24116,26 @@
       "proceeds": 255.369004290008,
       "pnl": 155.369004290008,
       "closedAt": "2026-11-29T22:43:31.359Z"
+    },
+    {
+      "reason": "longdated",
+      "wallet": "0x0c0e270cf879583d6a0142fc817e05b768d0434e",
+      "name": "The Spirit of Ukraine>UMA",
+      "asset": "64567203262874493228125345172786119741751988350727082094309463494623975963306",
+      "conditionId": "0xa94d6d38aadfed1c9705800330db2cf11deea1b7086ab1aad647abcc6337651f",
+      "outcomeIndex": 1,
+      "title": "US-Iran Final Nuclear Deal by November 30, 2026?",
+      "outcome": "No",
+      "slug": "us-iran-final-nuclear-deal-by-november-30-2026",
+      "whalePrice": 0.898996017536227,
+      "ourPrice": 0.898996017536227,
+      "shares": 111.23519798681453,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-30T17:43:03.546Z",
+      "proceeds": 111.23519798681453,
+      "pnl": 11.235197986814526,
+      "closedAt": "2026-12-01T07:13:49.858Z"
     }
   ]
 }
