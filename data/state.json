@@ -9950,23 +9950,6 @@
       "rules": 2,
       "openedAt": "2026-10-26T16:10:03.397Z"
     },
-    "longdated:0x511f9c771449162349795d17becf8b37031acbe1:93593703016205299297957031949983003991961145226239425459340239976936825086153": {
-      "reason": "longdated",
-      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
-      "name": "Bigggggggg",
-      "asset": "93593703016205299297957031949983003991961145226239425459340239976936825086153",
-      "conditionId": "0x453030e67b67b385dd40b3211850a7a451235d8f8ed041589ed387d28252692b",
-      "outcomeIndex": 1,
-      "title": "Will Philadelphia Union win the 2026 MLS Cup?",
-      "outcome": "No",
-      "slug": "will-philadelphia-union-win-the-2026-mls-cup",
-      "whalePrice": 0.9649562874,
-      "ourPrice": 0.9649562874,
-      "shares": 103.63163731431013,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-26T16:10:03.412Z"
-    },
     "longdated:0x511f9c771449162349795d17becf8b37031acbe1:53384225333392383902803409866800818816024950359405346713806516543997495180325": {
       "reason": "longdated",
       "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
@@ -24136,6 +24119,26 @@
       "proceeds": 111.23519798681453,
       "pnl": 11.235197986814526,
       "closedAt": "2026-12-01T07:13:49.858Z"
+    },
+    {
+      "reason": "longdated",
+      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+      "name": "Bigggggggg",
+      "asset": "93593703016205299297957031949983003991961145226239425459340239976936825086153",
+      "conditionId": "0x453030e67b67b385dd40b3211850a7a451235d8f8ed041589ed387d28252692b",
+      "outcomeIndex": 1,
+      "title": "Will Philadelphia Union win the 2026 MLS Cup?",
+      "outcome": "No",
+      "slug": "will-philadelphia-union-win-the-2026-mls-cup",
+      "whalePrice": 0.9649562874,
+      "ourPrice": 0.9649562874,
+      "shares": 103.63163731431013,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-26T16:10:03.412Z",
+      "proceeds": 103.63163731431013,
+      "pnl": 3.631637314310126,
+      "closedAt": "2026-12-03T05:19:32.678Z"
     }
   ]
 }
