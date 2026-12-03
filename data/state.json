@@ -9882,23 +9882,6 @@
       "rules": 2,
       "openedAt": "2026-10-26T13:14:57.038Z"
     },
-    "longdated:0x511f9c771449162349795d17becf8b37031acbe1:5826568493066105614989459498433637387489967454167907705715384678370846750087": {
-      "reason": "longdated",
-      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
-      "name": "Bigggggggg",
-      "asset": "5826568493066105614989459498433637387489967454167907705715384678370846750087",
-      "conditionId": "0xfa4b4e1b72cbe5f2ed5dcdca162b16bc77d1c15575ad16fc03f41cb78d72e0f8",
-      "outcomeIndex": 1,
-      "title": "Will Los Angeles FC win the 2026 MLS Cup?",
-      "outcome": "No",
-      "slug": "will-los-angeles-fc-win-the-2026-mls-cup",
-      "whalePrice": 0.9639478673,
-      "ourPrice": 0.9639478673,
-      "shares": 103.74005005073369,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-26T16:10:03.343Z"
-    },
     "longdated:0x511f9c771449162349795d17becf8b37031acbe1:30273419270813447379243933173871506324749398308368755368739636493172023241977": {
       "reason": "longdated",
       "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
@@ -24139,6 +24122,26 @@
       "proceeds": 103.63163731431013,
       "pnl": 3.631637314310126,
       "closedAt": "2026-12-03T05:19:32.678Z"
+    },
+    {
+      "reason": "longdated",
+      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+      "name": "Bigggggggg",
+      "asset": "5826568493066105614989459498433637387489967454167907705715384678370846750087",
+      "conditionId": "0xfa4b4e1b72cbe5f2ed5dcdca162b16bc77d1c15575ad16fc03f41cb78d72e0f8",
+      "outcomeIndex": 1,
+      "title": "Will Los Angeles FC win the 2026 MLS Cup?",
+      "outcome": "No",
+      "slug": "will-los-angeles-fc-win-the-2026-mls-cup",
+      "whalePrice": 0.9639478673,
+      "ourPrice": 0.9639478673,
+      "shares": 103.74005005073369,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-26T16:10:03.343Z",
+      "proceeds": 103.74005005073369,
+      "pnl": 3.740050050733686,
+      "closedAt": "2026-12-03T06:50:23.432Z"
     }
   ]
 }
