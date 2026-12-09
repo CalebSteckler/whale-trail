@@ -348,25 +348,6 @@
       "lagS": 345,
       "rules": 2,
       "openedAt": "2026-10-27T13:03:05.332Z"
-    },
-    "0x511f9c771449162349795d17becf8b37031acbe1:14318768320690154026960385538734290827537114750294450700303866373945933328663": {
-      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
-      "name": "Bigggggggg",
-      "asset": "14318768320690154026960385538734290827537114750294450700303866373945933328663",
-      "conditionId": "0x117eb908f789209dbd017ac2f1a814f3f795d3c0d89809c558b56770b9f4f1ad",
-      "outcomeIndex": 1,
-      "title": "Will the Democratic Party candidate win the 2026 Texas Senate election by 6%-9%?",
-      "outcome": "No",
-      "slug": "will-the-democratic-party-candidate-win-the-2026-texas-senate-election-by-6-9",
-      "eventSlug": "texas-senate-margin-of-victory-2026",
-      "whalePrice": 0.8660000000000001,
-      "whaleUsd": 284.90534,
-      "ourPrice": 0.859,
-      "shares": 116.41443538998836,
-      "stake": 100,
-      "lagS": 185,
-      "rules": 2,
-      "openedAt": "2026-11-01T19:36:42.235Z"
     }
   },
   "closed": [
@@ -9441,6 +9422,29 @@
       "pnl": 20.48192771084338,
       "closedAt": "2026-12-08T20:18:16.586Z",
       "note": "resolved WIN"
+    },
+    {
+      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+      "name": "Bigggggggg",
+      "asset": "14318768320690154026960385538734290827537114750294450700303866373945933328663",
+      "conditionId": "0x117eb908f789209dbd017ac2f1a814f3f795d3c0d89809c558b56770b9f4f1ad",
+      "outcomeIndex": 1,
+      "title": "Will the Democratic Party candidate win the 2026 Texas Senate election by 6%-9%?",
+      "outcome": "No",
+      "slug": "will-the-democratic-party-candidate-win-the-2026-texas-senate-election-by-6-9",
+      "eventSlug": "texas-senate-margin-of-victory-2026",
+      "whalePrice": 0.8660000000000001,
+      "whaleUsd": 284.90534,
+      "ourPrice": 0.859,
+      "shares": 116.41443538998836,
+      "stake": 100,
+      "lagS": 185,
+      "rules": 2,
+      "openedAt": "2026-11-01T19:36:42.235Z",
+      "proceeds": 116.41443538998836,
+      "pnl": 16.414435389988355,
+      "closedAt": "2026-12-09T04:37:17.780Z",
+      "note": "resolved WIN"
     }
   ],
   "shadow": {
@@ -10837,23 +10841,6 @@
       "stake": 100,
       "rules": 2,
       "openedAt": "2026-11-01T00:56:26.110Z"
-    },
-    "topic:0x511f9c771449162349795d17becf8b37031acbe1:109285170864917252207472432685991518334643073414250330590324669502203469843082": {
-      "reason": "topic",
-      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
-      "name": "Bigggggggg",
-      "asset": "109285170864917252207472432685991518334643073414250330590324669502203469843082",
-      "conditionId": "0xacd8e57ae81e99b37971604e8ee183521c00221da76afbba65465cf732b298e5",
-      "outcomeIndex": 1,
-      "title": "Will the Republican Party candidate win the 2026 Texas Senate election by 3%-6%?",
-      "outcome": "No",
-      "slug": "will-the-republican-party-candidate-win-the-2026-texas-senate-election-by-3-6",
-      "whalePrice": 0.9453274263999999,
-      "ourPrice": 0.9453274263999999,
-      "shares": 105.78345365565076,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-11-01T19:36:42.236Z"
     },
     "benched:0xddc38b82423310f5bbf2e2dc58745661a624029c:1760922922596715900939633606868324070734250528724392413423435137256892923904": {
       "reason": "benched",
@@ -24152,6 +24139,26 @@
       "proceeds": 104.89066874965047,
       "pnl": 4.890668749650473,
       "closedAt": "2026-12-07T02:08:34.749Z"
+    },
+    {
+      "reason": "topic",
+      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+      "name": "Bigggggggg",
+      "asset": "109285170864917252207472432685991518334643073414250330590324669502203469843082",
+      "conditionId": "0xacd8e57ae81e99b37971604e8ee183521c00221da76afbba65465cf732b298e5",
+      "outcomeIndex": 1,
+      "title": "Will the Republican Party candidate win the 2026 Texas Senate election by 3%-6%?",
+      "outcome": "No",
+      "slug": "will-the-republican-party-candidate-win-the-2026-texas-senate-election-by-3-6",
+      "whalePrice": 0.9453274263999999,
+      "ourPrice": 0.9453274263999999,
+      "shares": 105.78345365565076,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-11-01T19:36:42.236Z",
+      "proceeds": 105.78345365565076,
+      "pnl": 5.78345365565076,
+      "closedAt": "2026-12-09T04:37:23.615Z"
     }
   ]
 }
