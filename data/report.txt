@@ -1,5 +1,5 @@
 Paper copies: 424 ($42400 staked) | closed 412, open 12
-Realized -$1105 | open marked to bid -$357 | total -$1463
+Realized -$1105 | open marked to bid -$360 | total -$1466
 Median price vs whale: 1.7% worse | avg detection lag 229s
 Capital tied up now: $1200 in 12 positions | peak at once $11100 | avg days locked per copy 5.9
 Wins/losses closed: 249/163
@@ -28,7 +28,7 @@ By whale (benched = 20+ closed with negative edge, no longer copied):
   SpringlyFawl                18 closed  +$178  edge +7.6c ±7.3c    |  0 open +$0
   THEHIGHLIFE                 18 closed  +$152  edge +5.7c ±11.1c   |  0 open +$0
   Tokenn                       6 closed  +$106  edge +19.5c ±14.5c  |  0 open +$0
-  Bigggggggg                  30 closed   +$71  edge -0.1c ±6.5c    |  3 open -$33  BENCHED
+  Bigggggggg                  30 closed   +$71  edge -0.1c ±6.5c    |  3 open -$36  BENCHED
   bitbe                        3 closed   -$22  edge -1.7c ±29.4c   |  0 open +$0
   para-Vision                 36 closed   -$26  edge -0.1c ±8.2c    |  0 open +$0  BENCHED
   JohnLKellyJr                61 closed   -$39  edge -1.1c ±6.1c    |  0 open +$0  BENCHED
