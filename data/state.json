@@ -9897,23 +9897,6 @@
       "rules": 2,
       "openedAt": "2026-10-26T16:10:03.371Z"
     },
-    "longdated:0x511f9c771449162349795d17becf8b37031acbe1:53384225333392383902803409866800818816024950359405346713806516543997495180325": {
-      "reason": "longdated",
-      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
-      "name": "Bigggggggg",
-      "asset": "53384225333392383902803409866800818816024950359405346713806516543997495180325",
-      "conditionId": "0x599d1c309af762d78ef21c3bedba221299e08443cc2edca0dbb7357398761fed",
-      "outcomeIndex": 1,
-      "title": "Will St. Louis City SC win the 2026 MLS Cup?",
-      "outcome": "No",
-      "slug": "will-st-louis-city-sc-win-the-2026-mls-cup",
-      "whalePrice": 0.9393053892,
-      "ourPrice": 0.9393053892,
-      "shares": 106.46164830925683,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-26T16:10:03.425Z"
-    },
     "longdated:0xb0c85813a7a4428f1139ff91d3118a92c391fe7f:67195436741524645658281305805764372654429922578574371658265901008745116070994": {
       "reason": "longdated",
       "wallet": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
@@ -24237,6 +24220,26 @@
       "proceeds": 107.52688172043011,
       "pnl": 7.5268817204301115,
       "closedAt": "2026-12-10T23:55:32.538Z"
+    },
+    {
+      "reason": "longdated",
+      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+      "name": "Bigggggggg",
+      "asset": "53384225333392383902803409866800818816024950359405346713806516543997495180325",
+      "conditionId": "0x599d1c309af762d78ef21c3bedba221299e08443cc2edca0dbb7357398761fed",
+      "outcomeIndex": 1,
+      "title": "Will St. Louis City SC win the 2026 MLS Cup?",
+      "outcome": "No",
+      "slug": "will-st-louis-city-sc-win-the-2026-mls-cup",
+      "whalePrice": 0.9393053892,
+      "ourPrice": 0.9393053892,
+      "shares": 106.46164830925683,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-26T16:10:03.425Z",
+      "proceeds": 106.46164830925683,
+      "pnl": 6.46164830925683,
+      "closedAt": "2026-12-13T07:17:12.890Z"
     }
   ]
 }
