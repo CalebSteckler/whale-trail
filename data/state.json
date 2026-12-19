@@ -9880,23 +9880,6 @@
       "rules": 2,
       "openedAt": "2026-10-26T13:14:57.038Z"
     },
-    "longdated:0x511f9c771449162349795d17becf8b37031acbe1:84574000497934483654021883960897167790320808755126238586349905107516873169399": {
-      "reason": "longdated",
-      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
-      "name": "Bigggggggg",
-      "asset": "84574000497934483654021883960897167790320808755126238586349905107516873169399",
-      "conditionId": "0x25bf49c93f524a86fcb640a93ccabec6cd377efb54f4112c2dbf6febc2845442",
-      "outcomeIndex": 1,
-      "title": "Will Vancouver Whitecaps FC win the 2026 MLS Cup?",
-      "outcome": "No",
-      "slug": "will-vancouver-whitecaps-fc-win-the-2026-mls-cup",
-      "whalePrice": 0.8699833533,
-      "ourPrice": 0.8699833533,
-      "shares": 114.94472810391417,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-26T16:10:03.371Z"
-    },
     "longdated:0xb0c85813a7a4428f1139ff91d3118a92c391fe7f:67195436741524645658281305805764372654429922578574371658265901008745116070994": {
       "reason": "longdated",
       "wallet": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
@@ -24240,6 +24223,26 @@
       "proceeds": 106.46164830925683,
       "pnl": 6.46164830925683,
       "closedAt": "2026-12-13T07:17:12.890Z"
+    },
+    {
+      "reason": "longdated",
+      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+      "name": "Bigggggggg",
+      "asset": "84574000497934483654021883960897167790320808755126238586349905107516873169399",
+      "conditionId": "0x25bf49c93f524a86fcb640a93ccabec6cd377efb54f4112c2dbf6febc2845442",
+      "outcomeIndex": 1,
+      "title": "Will Vancouver Whitecaps FC win the 2026 MLS Cup?",
+      "outcome": "No",
+      "slug": "will-vancouver-whitecaps-fc-win-the-2026-mls-cup",
+      "whalePrice": 0.8699833533,
+      "ourPrice": 0.8699833533,
+      "shares": 114.94472810391417,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-26T16:10:03.371Z",
+      "proceeds": 0,
+      "pnl": -100,
+      "closedAt": "2026-12-19T07:24:33.235Z"
     }
   ]
 }
