@@ -10101,23 +10101,6 @@
       "rules": 2,
       "openedAt": "2026-10-29T12:39:17.123Z"
     },
-    "longdated:0x511f9c771449162349795d17becf8b37031acbe1:22053271793248125256451687157287125154284715142130477499624815153763089628557": {
-      "reason": "longdated",
-      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
-      "name": "Bigggggggg",
-      "asset": "22053271793248125256451687157287125154284715142130477499624815153763089628557",
-      "conditionId": "0xbd1d0889e5037c451bb1e45163749786fe4acc10af2ab40477e7052766054712",
-      "outcomeIndex": 1,
-      "title": "Will the Baltimore Ravens win the 2027 NFL league championship?",
-      "outcome": "No",
-      "slug": "will-the-baltimore-ravens-win-the-2027-nfl-league-championship",
-      "whalePrice": 0.95,
-      "ourPrice": 0.95,
-      "shares": 105.26315789473685,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-29T16:00:21.981Z"
-    },
     "longdated:0x511f9c771449162349795d17becf8b37031acbe1:47412485874176023148834455634160749312363704169131690715196573157479647440035": {
       "reason": "longdated",
       "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
@@ -24243,6 +24226,26 @@
       "proceeds": 0,
       "pnl": -100,
       "closedAt": "2026-12-19T07:24:33.235Z"
+    },
+    {
+      "reason": "longdated",
+      "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
+      "name": "Bigggggggg",
+      "asset": "22053271793248125256451687157287125154284715142130477499624815153763089628557",
+      "conditionId": "0xbd1d0889e5037c451bb1e45163749786fe4acc10af2ab40477e7052766054712",
+      "outcomeIndex": 1,
+      "title": "Will the Baltimore Ravens win the 2027 NFL league championship?",
+      "outcome": "No",
+      "slug": "will-the-baltimore-ravens-win-the-2027-nfl-league-championship",
+      "whalePrice": 0.95,
+      "ourPrice": 0.95,
+      "shares": 105.26315789473685,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-29T16:00:21.981Z",
+      "proceeds": 105.26315789473685,
+      "pnl": 5.26315789473685,
+      "closedAt": "2026-12-21T00:47:41.999Z"
     }
   ]
 }
