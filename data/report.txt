@@ -1,5 +1,5 @@
 Paper copies: 424 ($42400 staked) | closed 412, open 12
-Realized -$1105 | open marked to bid -$428 | total -$1534
+Realized -$1105 | open marked to bid -$429 | total -$1534
 Median price vs whale: 1.7% worse | avg detection lag 229s
 Capital tied up now: $1200 in 12 positions | peak at once $11100 | avg days locked per copy 6.3
 Wins/losses closed: 249/163
