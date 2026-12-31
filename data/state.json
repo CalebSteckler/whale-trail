@@ -9633,23 +9633,6 @@
       "rules": 2,
       "openedAt": "2026-10-24T02:24:36.199Z"
     },
-    "longdated:0xfbedb045813457be883ad83dd1078e88a2a1a665:37090128566507509913630589460372620352013766554886380785463533062224343545231": {
-      "reason": "longdated",
-      "wallet": "0xfbedb045813457be883ad83dd1078e88a2a1a665",
-      "name": "SpringlyFawl",
-      "asset": "37090128566507509913630589460372620352013766554886380785463533062224343545231",
-      "conditionId": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
-      "outcomeIndex": 0,
-      "title": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-      "outcome": "Yes",
-      "slug": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
-      "whalePrice": 0.754,
-      "ourPrice": 0.754,
-      "shares": 132.6259946949602,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-24T23:07:48.691Z"
-    },
     "topic:0x511f9c771449162349795d17becf8b37031acbe1:39327093648989475248440677391796784378243177545825434991706549573320777654762": {
       "reason": "topic",
       "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
@@ -24257,6 +24240,26 @@
       "proceeds": 0,
       "pnl": -100,
       "closedAt": "2026-12-31T19:04:43.796Z"
+    },
+    {
+      "reason": "longdated",
+      "wallet": "0xfbedb045813457be883ad83dd1078e88a2a1a665",
+      "name": "SpringlyFawl",
+      "asset": "37090128566507509913630589460372620352013766554886380785463533062224343545231",
+      "conditionId": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
+      "outcomeIndex": 0,
+      "title": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+      "outcome": "Yes",
+      "slug": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+      "whalePrice": 0.754,
+      "ourPrice": 0.754,
+      "shares": 132.6259946949602,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-24T23:07:48.691Z",
+      "proceeds": 132.6259946949602,
+      "pnl": 32.62599469496021,
+      "closedAt": "2026-12-31T20:24:23.301Z"
     }
   ]
 }
