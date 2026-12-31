@@ -1,7 +1,7 @@
 Paper copies: 424 ($42400 staked) | closed 412, open 12
 Realized -$1105 | open marked to bid -$434 | total -$1539
 Median price vs whale: 1.7% worse | avg detection lag 229s
-Capital tied up now: $1200 in 12 positions | peak at once $11100 | avg days locked per copy 6.4
+Capital tied up now: $1200 in 12 positions | peak at once $11100 | avg days locked per copy 6.5
 Wins/losses closed: 249/163
 Without the 5 best trades: -$2661 (is it a strategy or a few lucky long shots?)
 
