@@ -1,24 +1,24 @@
-Paper copies: 424 ($42400 staked) | closed 412, open 12
-Realized -$1105 | open marked to bid -$434 | total -$1539
+Paper copies: 424 ($42400 staked) | closed 414, open 10
+Realized -$1124 | open marked to bid -$416 | total -$1540
 Median price vs whale: 1.7% worse | avg detection lag 229s
-Capital tied up now: $1200 in 12 positions | peak at once $11100 | avg days locked per copy 6.5
-Wins/losses closed: 249/163
-Without the 5 best trades: -$2661 (is it a strategy or a few lucky long shots?)
+Capital tied up now: $1000 in 10 positions | peak at once $11100 | avg days locked per copy 6.5
+Wins/losses closed: 250/164
+Without the 5 best trades: -$2679 (is it a strategy or a few lucky long shots?)
 
 By rules version (v3 = out of sample, frozen 2026-11-11):
-  v1                          248 closed  +$1310  roi   5.3%  edge +1.2c ±2.8c
+  v1                          250 closed  +$1292  roi   5.2%  edge +1.0c ±2.8c
   v2                          164 closed  -$2416  roi -14.7%  edge -6.5c ±3.3c
 
 By category:
   sports                      139 closed   -$144  roi  -1.0%  edge -2.4c ±4.2c
   politics                    101 closed  -$1078  roi -10.7%  edge -4.1c ±3.7c
   esports                     100 closed    +$26  roi   0.3%  edge +1.0c ±4.7c
-  other                        71 closed    +$82  roi   1.1%  edge -1.6c ±3.9c
+  other                        73 closed    +$63  roi   0.9%  edge -2.3c ±4.0c
   crypto                        1 closed     +$8  roi   8.1%  edge +7.5c ±0.0c
 
 By entry price:
-  c 50-70c                    176 closed   -$704  roi  -4.0%  edge -2.1c ±3.6c
-  e 85c+                       81 closed    +$23  roi   0.3%  edge +0.5c ±2.6c
+  c 50-70c                    177 closed   -$622  roi  -3.5%  edge -1.8c ±3.6c
+  e 85c+                       82 closed    -$77  roi  -0.9%  edge -0.7c ±2.8c
   b 30-50c                     77 closed   -$277  roi  -3.6%  edge -0.3c ±5.4c
   d 70-85c                     68 closed   -$619  roi  -9.1%  edge -7.1c ±5.2c
   a <30c                       10 closed   +$472  roi  47.2%  edge +7.8c ±14.9c
@@ -41,13 +41,13 @@ By whale (benched = 20+ closed with negative edge, no longer copied):
   The Spirit of Ukraine>UMA   12 closed  -$144  edge -7.1c ±11.6c   |  0 open +$0
   thanksforplayin             21 closed  -$196  edge -5.6c ±5.7c    |  0 open +$0  BENCHED
   defillama7                  10 closed  -$401  edge -24.8c ±10.1c  REAL- |  1 open -$100
-  qwen4.1.fund                51 closed  -$581  edge -6.4c ±5.2c    |  6 open -$218  BENCHED
+  qwen4.1.fund                53 closed  -$599  edge -7.2c ±5.4c    |  4 open -$201  BENCHED
 
-Skipped bets, had we taken them (69 still open, held to resolution):
+Skipped bets, had we taken them (67 still open, held to resolution):
 
 
   benched                     401 closed   -$823  roi  -2.1%  edge -1.4c ±2.3c
-  topic                       184 closed  +$1665  roi   9.0%  edge +1.4c ±3.0c
+  topic                       185 closed  +$1565  roi   8.5%  edge +0.9c ±3.0c
   drift (moved against us)     36 closed   +$111  roi   3.1%  edge +3.7c ±7.6c
-  longdated                    32 closed   +$494  roi  15.4%  edge +6.7c ±6.3c
+  longdated                    33 closed   +$527  roi  16.0%  edge +7.2c ±6.1c
   drift (moved for us)         24 closed   -$474  roi -19.7%  edge -3.2c ±8.7c
