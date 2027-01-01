@@ -112,24 +112,6 @@
       "lagS": 52,
       "openedAt": "2026-10-22T16:00:45.905Z"
     },
-    "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f:102723918081644490126383882876216056971015484595406893020273651317068912986031": {
-      "wallet": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
-      "name": "qwen4.1.fund",
-      "asset": "102723918081644490126383882876216056971015484595406893020273651317068912986031",
-      "conditionId": "0x55a5a4b50b7947482e95af8f638fa0b8d9a46740c5cd04c6799443e83565176a",
-      "outcomeIndex": 1,
-      "title": "Will Apple be the largest company in the world by market cap on December 31?",
-      "outcome": "No",
-      "slug": "will-apple-be-the-largest-company-in-the-world-by-market-cap-on-december-31-291",
-      "eventSlug": "largest-company-end-of-december-2026",
-      "whalePrice": 0.6479674008,
-      "whaleUsd": 288.015029981592,
-      "ourPrice": 0.6576165437933141,
-      "shares": 152.0643009118541,
-      "stake": 100,
-      "lagS": 187,
-      "openedAt": "2026-10-22T17:13:48.243Z"
-    },
     "0x511f9c771449162349795d17becf8b37031acbe1:63295916941072153819254862715217707355212712280349679290098809403087096728046": {
       "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
       "name": "Bigggggggg",
@@ -9477,6 +9459,28 @@
       "pnl": -100,
       "closedAt": "2026-12-31T19:04:43.796Z",
       "note": "resolved LOSS"
+    },
+    {
+      "wallet": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
+      "name": "qwen4.1.fund",
+      "asset": "102723918081644490126383882876216056971015484595406893020273651317068912986031",
+      "conditionId": "0x55a5a4b50b7947482e95af8f638fa0b8d9a46740c5cd04c6799443e83565176a",
+      "outcomeIndex": 1,
+      "title": "Will Apple be the largest company in the world by market cap on December 31?",
+      "outcome": "No",
+      "slug": "will-apple-be-the-largest-company-in-the-world-by-market-cap-on-december-31-291",
+      "eventSlug": "largest-company-end-of-december-2026",
+      "whalePrice": 0.6479674008,
+      "whaleUsd": 288.015029981592,
+      "ourPrice": 0.6576165437933141,
+      "shares": 152.0643009118541,
+      "stake": 100,
+      "lagS": 187,
+      "openedAt": "2026-10-22T17:13:48.243Z",
+      "proceeds": 0,
+      "pnl": -100,
+      "closedAt": "2027-01-01T00:11:27.600Z",
+      "note": "resolved LOSS"
     }
   ],
   "shadow": {
@@ -10295,23 +10299,6 @@
       "stake": 100,
       "rules": 2,
       "openedAt": "2026-10-29T17:52:34.083Z"
-    },
-    "topic:0xe949065b6c64308369c26dc590121623a5a4dea6:114033095271617070714983865791504478906266507670567428753203001241312040895286": {
-      "reason": "topic",
-      "wallet": "0xe949065b6c64308369c26dc590121623a5a4dea6",
-      "name": "zerone777",
-      "asset": "114033095271617070714983865791504478906266507670567428753203001241312040895286",
-      "conditionId": "0x684e5b72d4e407695397a79ed75ef37273c2655ca2548791a4153233d3744696",
-      "outcomeIndex": 1,
-      "title": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-      "outcome": "No",
-      "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
-      "whalePrice": 0.39,
-      "ourPrice": 0.39,
-      "shares": 256.4102564102564,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-29T20:33:37.374Z"
     },
     "benched:0xb0c85813a7a4428f1139ff91d3118a92c391fe7f:49636903774656609002827178834903567411153682608112580794161452009917896529249": {
       "reason": "benched",
@@ -24260,6 +24247,26 @@
       "proceeds": 132.6259946949602,
       "pnl": 32.62599469496021,
       "closedAt": "2026-12-31T20:24:23.301Z"
+    },
+    {
+      "reason": "topic",
+      "wallet": "0xe949065b6c64308369c26dc590121623a5a4dea6",
+      "name": "zerone777",
+      "asset": "114033095271617070714983865791504478906266507670567428753203001241312040895286",
+      "conditionId": "0x684e5b72d4e407695397a79ed75ef37273c2655ca2548791a4153233d3744696",
+      "outcomeIndex": 1,
+      "title": "Will NVIDIA be the largest company in the world by market cap on December 31?",
+      "outcome": "No",
+      "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
+      "whalePrice": 0.39,
+      "ourPrice": 0.39,
+      "shares": 256.4102564102564,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-29T20:33:37.374Z",
+      "proceeds": 256.4102564102564,
+      "pnl": 156.4102564102564,
+      "closedAt": "2027-01-01T00:11:33.779Z"
     }
   ]
 }
