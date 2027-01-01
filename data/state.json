@@ -9709,23 +9709,6 @@
       "rules": 2,
       "openedAt": "2026-10-26T02:40:43.573Z"
     },
-    "longdated:0x676c1bb692c76b57b06f1b93817515acfa5ce139:35018437165125254956927767138387710450173566248362420011510696931332345783539": {
-      "reason": "longdated",
-      "wallet": "0x676c1bb692c76b57b06f1b93817515acfa5ce139",
-      "name": "para-Vision",
-      "asset": "35018437165125254956927767138387710450173566248362420011510696931332345783539",
-      "conditionId": "0x2c9e595051e5c8486d78c646a67a5e145ec5db47d8bbe51380e6f7dde22215c2",
-      "outcomeIndex": 0,
-      "title": "Will GEN be number 1 on the end of year Global Power Rankings?",
-      "outcome": "Yes",
-      "slug": "will-gen-be-number-1-on-the-end-of-year-global-power-rankings-20260729165154427",
-      "whalePrice": 0.3841320278,
-      "ourPrice": 0.3841320278,
-      "shares": 260.32716035869163,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-26T08:09:49.891Z"
-    },
     "benched:0xddc38b82423310f5bbf2e2dc58745661a624029c:1767600004548258246524498967047983822226877435355664926624514129578340384768": {
       "reason": "benched",
       "wallet": "0xddc38b82423310f5bbf2e2dc58745661a624029c",
@@ -10456,23 +10439,6 @@
       "stake": 100,
       "rules": 2,
       "openedAt": "2026-10-31T20:49:09.985Z"
-    },
-    "benched:0x676c1bb692c76b57b06f1b93817515acfa5ce139:79732197274331323100050833178410901890719540419403949634899597688375398285369": {
-      "reason": "benched",
-      "wallet": "0x676c1bb692c76b57b06f1b93817515acfa5ce139",
-      "name": "para-Vision",
-      "asset": "79732197274331323100050833178410901890719540419403949634899597688375398285369",
-      "conditionId": "0x62a98ae70cb7d8f5c4880dc440d17e4db3b6c60c266795da868c039142d88965",
-      "outcomeIndex": 1,
-      "title": "Will HLE be number 1 on the end of year Global Power Rankings?",
-      "outcome": "No",
-      "slug": "will-hle-be-number-1-on-the-end-of-year-global-power-rankings-20260729165154425",
-      "whalePrice": 0.8536853685,
-      "ourPrice": 0.8536853685,
-      "shares": 117.13917526278887,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-31T23:32:08.670Z"
     },
     "benched:0xddc38b82423310f5bbf2e2dc58745661a624029c:1760922922596715900939633606868324070734250528724392413423435137256892923904": {
       "reason": "benched",
@@ -24277,6 +24243,46 @@
       "proceeds": 0,
       "pnl": -100,
       "closedAt": "2027-01-01T08:18:02.108Z"
+    },
+    {
+      "reason": "longdated",
+      "wallet": "0x676c1bb692c76b57b06f1b93817515acfa5ce139",
+      "name": "para-Vision",
+      "asset": "35018437165125254956927767138387710450173566248362420011510696931332345783539",
+      "conditionId": "0x2c9e595051e5c8486d78c646a67a5e145ec5db47d8bbe51380e6f7dde22215c2",
+      "outcomeIndex": 0,
+      "title": "Will GEN be number 1 on the end of year Global Power Rankings?",
+      "outcome": "Yes",
+      "slug": "will-gen-be-number-1-on-the-end-of-year-global-power-rankings-20260729165154427",
+      "whalePrice": 0.3841320278,
+      "ourPrice": 0.3841320278,
+      "shares": 260.32716035869163,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-26T08:09:49.891Z",
+      "proceeds": 0,
+      "pnl": -100,
+      "closedAt": "2027-01-01T09:03:19.448Z"
+    },
+    {
+      "reason": "benched",
+      "wallet": "0x676c1bb692c76b57b06f1b93817515acfa5ce139",
+      "name": "para-Vision",
+      "asset": "79732197274331323100050833178410901890719540419403949634899597688375398285369",
+      "conditionId": "0x62a98ae70cb7d8f5c4880dc440d17e4db3b6c60c266795da868c039142d88965",
+      "outcomeIndex": 1,
+      "title": "Will HLE be number 1 on the end of year Global Power Rankings?",
+      "outcome": "No",
+      "slug": "will-hle-be-number-1-on-the-end-of-year-global-power-rankings-20260729165154425",
+      "whalePrice": 0.8536853685,
+      "ourPrice": 0.8536853685,
+      "shares": 117.13917526278887,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-31T23:32:08.670Z",
+      "proceeds": 117.13917526278887,
+      "pnl": 17.139175262788868,
+      "closedAt": "2027-01-01T09:03:25.112Z"
     }
   ]
 }
