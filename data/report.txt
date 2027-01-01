@@ -43,11 +43,11 @@ By whale (benched = 20+ closed with negative edge, no longer copied):
   defillama7                  10 closed  -$401  edge -24.8c ±10.1c  REAL- |  1 open -$100
   qwen4.1.fund                54 closed  -$699  edge -8.2c ±5.4c    |  3 open -$100  BENCHED
 
-Skipped bets, had we taken them (66 still open, held to resolution):
+Skipped bets, had we taken them (61 still open, held to resolution):
 
 
-  benched                     401 closed   -$823  roi  -2.1%  edge -1.4c ±2.3c
+  benched                     404 closed  -$1006  roi  -2.5%  edge -1.5c ±2.3c
   topic                       186 closed  +$1721  roi   9.3%  edge +1.2c ±3.0c
   drift (moved against us)     36 closed   +$111  roi   3.1%  edge +3.7c ±7.6c
-  longdated                    33 closed   +$527  roi  16.0%  edge +7.2c ±6.1c
+  longdated                    35 closed   +$327  roi   9.3%  edge +4.4c ±6.1c
   drift (moved for us)         24 closed   -$474  roi -19.7%  edge -3.2c ±8.7c
