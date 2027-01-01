@@ -1,24 +1,24 @@
-Paper copies: 424 ($42400 staked) | closed 415, open 9
-Realized -$1224 | open marked to bid -$316 | total -$1540
+Paper copies: 424 ($42400 staked) | closed 416, open 8
+Realized -$1216 | open marked to bid -$323 | total -$1539
 Median price vs whale: 1.7% worse | avg detection lag 229s
-Capital tied up now: $900 in 9 positions | peak at once $11100 | avg days locked per copy 6.5
-Wins/losses closed: 250/165
-Without the 5 best trades: -$2779 (is it a strategy or a few lucky long shots?)
+Capital tied up now: $800 in 8 positions | peak at once $11100 | avg days locked per copy 6.5
+Wins/losses closed: 251/165
+Without the 5 best trades: -$2772 (is it a strategy or a few lucky long shots?)
 
 By rules version (v3 = out of sample, frozen 2026-11-11):
-  v1                          251 closed  +$1192  roi   4.8%  edge +0.8c ±2.8c
+  v1                          252 closed  +$1199  roi   4.8%  edge +0.8c ±2.8c
   v2                          164 closed  -$2416  roi -14.7%  edge -6.5c ±3.3c
 
 By category:
   sports                      139 closed   -$144  roi  -1.0%  edge -2.4c ±4.2c
   politics                    101 closed  -$1078  roi -10.7%  edge -4.1c ±3.7c
   esports                     100 closed    +$26  roi   0.3%  edge +1.0c ±4.7c
-  other                        74 closed    -$37  roi  -0.5%  edge -3.1c ±4.1c
+  other                        75 closed    -$29  roi  -0.4%  edge -3.0c ±4.0c
   crypto                        1 closed     +$8  roi   8.1%  edge +7.5c ±0.0c
 
 By entry price:
   c 50-70c                    178 closed   -$722  roi  -4.1%  edge -2.2c ±3.6c
-  e 85c+                       82 closed    -$77  roi  -0.9%  edge -0.7c ±2.8c
+  e 85c+                       83 closed    -$70  roi  -0.8%  edge -0.6c ±2.8c
   b 30-50c                     77 closed   -$277  roi  -3.6%  edge -0.3c ±5.4c
   d 70-85c                     68 closed   -$619  roi  -9.1%  edge -7.1c ±5.2c
   a <30c                       10 closed   +$472  roi  47.2%  edge +7.8c ±14.9c
@@ -35,13 +35,13 @@ By whale (benched = 20+ closed with negative edge, no longer copied):
   ethBELIVER                   2 closed   -$63  edge -23.0c ±50.0c  |  0 open +$0
   tiger105                    29 closed   -$64  edge -2.2c ±9.3c    |  0 open +$0  BENCHED
   DelidelaDele                25 closed   -$79  edge -0.4c ±9.9c    |  0 open +$0  BENCHED
-  zerone777                   34 closed   -$91  edge +2.8c ±6.1c    |  1 open +$7
+  zerone777                   35 closed   -$84  edge +2.9c ±5.9c    |  0 open +$0
   WoofMaster                   1 closed  -$100  edge -42.0c ±0.0c   |  0 open +$0
   gangmusic                    3 closed  -$131  edge -22.0c ±31.5c  |  0 open +$0
   The Spirit of Ukraine>UMA   12 closed  -$144  edge -7.1c ±11.6c   |  0 open +$0
   thanksforplayin             21 closed  -$196  edge -5.6c ±5.7c    |  0 open +$0  BENCHED
   defillama7                  10 closed  -$401  edge -24.8c ±10.1c  REAL- |  1 open -$100
-  qwen4.1.fund                54 closed  -$699  edge -8.2c ±5.4c    |  3 open -$101  BENCHED
+  qwen4.1.fund                54 closed  -$699  edge -8.2c ±5.4c    |  3 open -$100  BENCHED
 
 Skipped bets, had we taken them (66 still open, held to resolution):
 
