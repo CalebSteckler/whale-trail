@@ -9879,23 +9879,6 @@
       "rules": 2,
       "openedAt": "2026-10-26T22:39:42.747Z"
     },
-    "benched:0xb0c85813a7a4428f1139ff91d3118a92c391fe7f:103233456944535770064535084746323132698241141769628138054370458021432484856079": {
-      "reason": "benched",
-      "wallet": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
-      "name": "qwen4.1.fund",
-      "asset": "103233456944535770064535084746323132698241141769628138054370458021432484856079",
-      "conditionId": "0x14d327328063504ab74b2ab11fe68ad305525fafc70effcd5ba5c5c688971988",
-      "outcomeIndex": 1,
-      "title": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
-      "outcome": "No",
-      "slug": "will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026",
-      "whalePrice": 0.39,
-      "ourPrice": 0.39,
-      "shares": 256.4102564102564,
-      "stake": 100,
-      "rules": 2,
-      "openedAt": "2026-10-27T08:33:05.167Z"
-    },
     "longdated:0xfbedb045813457be883ad83dd1078e88a2a1a665:95857328899006698426560952919509163544152315663112942013127648104914930931076": {
       "reason": "longdated",
       "wallet": "0xfbedb045813457be883ad83dd1078e88a2a1a665",
@@ -24283,6 +24266,26 @@
       "proceeds": 117.13917526278887,
       "pnl": 17.139175262788868,
       "closedAt": "2027-01-01T09:03:25.112Z"
+    },
+    {
+      "reason": "benched",
+      "wallet": "0xb0c85813a7a4428f1139ff91d3118a92c391fe7f",
+      "name": "qwen4.1.fund",
+      "asset": "103233456944535770064535084746323132698241141769628138054370458021432484856079",
+      "conditionId": "0x14d327328063504ab74b2ab11fe68ad305525fafc70effcd5ba5c5c688971988",
+      "outcomeIndex": 1,
+      "title": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+      "outcome": "No",
+      "slug": "will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026",
+      "whalePrice": 0.39,
+      "ourPrice": 0.39,
+      "shares": 256.4102564102564,
+      "stake": 100,
+      "rules": 2,
+      "openedAt": "2026-10-27T08:33:05.167Z",
+      "proceeds": 0,
+      "pnl": -100,
+      "closedAt": "2027-01-01T13:34:58.773Z"
     }
   ]
 }
