@@ -94,24 +94,6 @@
       "lagS": 341,
       "openedAt": "2026-10-20T21:17:47.923Z"
     },
-    "0xe949065b6c64308369c26dc590121623a5a4dea6:6445211428898989717753766458818466040108296078542892311714849544809718164798": {
-      "wallet": "0xe949065b6c64308369c26dc590121623a5a4dea6",
-      "name": "zerone777",
-      "asset": "6445211428898989717753766458818466040108296078542892311714849544809718164798",
-      "conditionId": "0x3a2bbd8defe7f688106ed3d18ce823181d86204f50504c5cfe77342ab826b37f",
-      "outcomeIndex": 1,
-      "title": "Will 3 Fed rate hikes happen in 2026?",
-      "outcome": "No",
-      "slug": "will-3-fed-rate-hikes-happen-in-2026-20260623190852892",
-      "eventSlug": "how-many-fed-rate-hikes-in-2026-20260623190717369",
-      "whalePrice": 0.9319999999999999,
-      "whaleUsd": 410.08932,
-      "ourPrice": 0.9327574830544059,
-      "shares": 107.20900321543408,
-      "stake": 100,
-      "lagS": 52,
-      "openedAt": "2026-10-22T16:00:45.905Z"
-    },
     "0x511f9c771449162349795d17becf8b37031acbe1:63295916941072153819254862715217707355212712280349679290098809403087096728046": {
       "wallet": "0x511f9c771449162349795d17becf8b37031acbe1",
       "name": "Bigggggggg",
@@ -9481,6 +9463,28 @@
       "pnl": -100,
       "closedAt": "2027-01-01T00:11:27.600Z",
       "note": "resolved LOSS"
+    },
+    {
+      "wallet": "0xe949065b6c64308369c26dc590121623a5a4dea6",
+      "name": "zerone777",
+      "asset": "6445211428898989717753766458818466040108296078542892311714849544809718164798",
+      "conditionId": "0x3a2bbd8defe7f688106ed3d18ce823181d86204f50504c5cfe77342ab826b37f",
+      "outcomeIndex": 1,
+      "title": "Will 3 Fed rate hikes happen in 2026?",
+      "outcome": "No",
+      "slug": "will-3-fed-rate-hikes-happen-in-2026-20260623190852892",
+      "eventSlug": "how-many-fed-rate-hikes-in-2026-20260623190717369",
+      "whalePrice": 0.9319999999999999,
+      "whaleUsd": 410.08932,
+      "ourPrice": 0.9327574830544059,
+      "shares": 107.20900321543408,
+      "stake": 100,
+      "lagS": 52,
+      "openedAt": "2026-10-22T16:00:45.905Z",
+      "proceeds": 107.20900321543408,
+      "pnl": 7.20900321543408,
+      "closedAt": "2027-01-01T07:09:51.611Z",
+      "note": "resolved WIN"
     }
   ],
   "shadow": {
